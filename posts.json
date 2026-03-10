@@ -1,0 +1,20 @@
+[
+  {
+    "title": "5 Daily Habits to Reduce Anxiety",
+    "description": "Learn simple habits to incorporate into your routine.",
+    "link": "blog/post-5-habits.html",
+    "image": "blog/images/anxiety.jpg"
+  },
+  {
+    "title": "How to Stop Overthinking",
+    "description": "Strategies to help break the cycle of overthinking.",
+    "link": "blog/stop-overthinking.html",
+    "image": "blog/images/overthinking.jpg"
+  },
+  {
+    "title": "Why Mental Rest Is Important",
+    "description": "Discover why taking breaks is essential for productivity.",
+    "link": "blog/mental-rest.html",
+    "image": "blog/images/mental-rest.jpg"
+  }
+]

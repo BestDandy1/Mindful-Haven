@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post Title | Mindful Haven</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header>
+<h1>Mindful Haven</h1>
+<nav>
+<ul>
+<li><a href="../index.html#home">Home</a></li>
+<li><a href="../index.html#blog">Blog</a></li>
+<li><a href="../index.html#resources">Resources</a></li>
+<li><a href="../index.html#about">About</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<article>
+<h2>Post Title Here</h2>
+<p><em>Publish date: YYYY-MM-DD</em></p>
+<img src="images/example.jpg" alt="Optional image">
+<p>Your article content goes here. Add paragraphs, tips, and insights for your readers.</p>
+</article>
+
+<section>
+<h3>Recent Posts</h3>
+<ul id="recent-posts"></ul>
+</section>
+</main>
+
+<footer>
+<p>© 2026 Mindful Haven</p>
+</footer>
+
+<script>
+fetch('../posts.json')
+  .then(res => res.json())
+  .then(posts => {
+    const recent = document.getElementById('recent-posts');
+    posts.slice(0,3).forEach(post => {
+      const li = document.createElement('li');
+      li.innerHTML = `<a href="${post.link}">${post.title}</a>`;
+      recent.appendChild(li);
+    });
+  });
+</script>
+
+</body>
+</html>
